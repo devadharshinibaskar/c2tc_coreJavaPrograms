@@ -1,5 +1,4 @@
 package dayone;
-
 public class CharDemos {
 
 	public static void main(String[] args) {
